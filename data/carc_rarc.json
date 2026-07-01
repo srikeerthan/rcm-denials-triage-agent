@@ -1,0 +1,113 @@
+{
+  "_meta": {
+    "description": "Canonical subset of X12 Claim Adjustment Reason Codes (CARC) and Remittance Advice Remark Codes (RARC). This file is the single source of truth for the agent. The model is NOT permitted to invent codes or their meanings; it must ground every classification in an entry here. In production this would be synced from the official X12 / WPC code lists (https://x12.org/codes) and CMS RARC list. The 'category' and 'typical_resolution' fields are this project's domain interpretation layer, not part of the X12 standard.",
+    "source": "Synthetic subset for assessment. Descriptions paraphrased from the X12 CARC/RARC standard.",
+    "version": "2026-06-demo"
+  },
+  "carc": {
+    "16": {
+      "type": "CARC",
+      "description": "Claim or service lacks information or has a submission/billing error.",
+      "category": "missing_information",
+      "typical_resolution": "correct_and_resubmit"
+    },
+    "18": {
+      "type": "CARC",
+      "description": "Exact duplicate of a previously submitted claim or service.",
+      "category": "duplicate",
+      "typical_resolution": "no_action_or_void"
+    },
+    "22": {
+      "type": "CARC",
+      "description": "This care may be covered by another payer per coordination of benefits.",
+      "category": "coordination_of_benefits",
+      "typical_resolution": "rebill_with_primary_eob"
+    },
+    "26": {
+      "type": "CARC",
+      "description": "Expenses incurred prior to the start of coverage.",
+      "category": "eligibility",
+      "typical_resolution": "verify_eligibility"
+    },
+    "27": {
+      "type": "CARC",
+      "description": "Expenses incurred after coverage terminated.",
+      "category": "eligibility",
+      "typical_resolution": "verify_eligibility"
+    },
+    "29": {
+      "type": "CARC",
+      "description": "The time limit for filing this claim has expired.",
+      "category": "timely_filing",
+      "typical_resolution": "appeal_with_proof_of_timely_submission"
+    },
+    "45": {
+      "type": "CARC",
+      "description": "Charge exceeds the fee schedule, maximum allowable, or contracted amount.",
+      "category": "contractual",
+      "typical_resolution": "contractual_write_off"
+    },
+    "50": {
+      "type": "CARC",
+      "description": "Non-covered service because the payer does not deem it a medical necessity.",
+      "category": "medical_necessity",
+      "typical_resolution": "appeal_with_clinical_documentation"
+    },
+    "96": {
+      "type": "CARC",
+      "description": "Non-covered charge(s).",
+      "category": "non_covered",
+      "typical_resolution": "verify_benefit_then_bill_patient_or_appeal"
+    },
+    "97": {
+      "type": "CARC",
+      "description": "Benefit for this service is included in the payment for another service already adjudicated (bundling).",
+      "category": "coding",
+      "typical_resolution": "review_bundling_then_appeal_or_correct"
+    },
+    "109": {
+      "type": "CARC",
+      "description": "Claim or service not covered by this payer or contractor; submit to the correct entity.",
+      "category": "non_covered",
+      "typical_resolution": "rebill_correct_payer"
+    },
+    "197": {
+      "type": "CARC",
+      "description": "Precertification, authorization, notification, or pre-treatment requirement was absent.",
+      "category": "authorization",
+      "typical_resolution": "appeal_with_auth_or_retro_auth"
+    },
+    "252": {
+      "type": "CARC",
+      "description": "An attachment or other documentation is required to adjudicate this claim or service.",
+      "category": "missing_information",
+      "typical_resolution": "submit_required_documentation"
+    }
+  },
+  "rarc": {
+    "N130": {
+      "type": "RARC",
+      "description": "Consult plan benefit documents or guidelines for restrictions on this service."
+    },
+    "M127": {
+      "type": "RARC",
+      "description": "Missing patient medical record for this service."
+    },
+    "N115": {
+      "type": "RARC",
+      "description": "Decision based on a Local Coverage Determination (LCD)."
+    },
+    "MA04": {
+      "type": "RARC",
+      "description": "Secondary payment cannot be considered without identity of or payment information from the primary payer."
+    },
+    "N479": {
+      "type": "RARC",
+      "description": "Missing Explanation of Benefits (coordination of benefits / Medicare secondary payer)."
+    },
+    "N522": {
+      "type": "RARC",
+      "description": "Duplicate of a claim processed or in process as a crossover/coordination-of-benefits claim."
+    }
+  }
+}

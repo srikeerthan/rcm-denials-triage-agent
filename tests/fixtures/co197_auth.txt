@@ -1,0 +1,13 @@
+ELECTRONIC REMITTANCE ADVICE (835)
+Payer: Meridian Health Plan
+Provider: Riverside Medical Group
+-----------------------------------------
+Claim ID: CLM-2026-0008842
+Patient Acct: RMG-554120
+Date of Service: 2026-03-14
+Billed Amount: $1,240.00
+Paid Amount: $0.00
+Adjustment: CO-197   Adjusted Amount: $1,240.00
+Remark: N130
+Reason text: This service was denied. Precertification/authorization was not
+obtained prior to the service being rendered.

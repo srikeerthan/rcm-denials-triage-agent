@@ -1,0 +1,10 @@
+REMITTANCE NOTICE
+Payer: Apex Insurance
+-----------------------------------------
+Claim: CLM-55-2231
+Patient Acct: AX-7781
+DOS: 2026-02-11
+Billed: $980.00
+Adjustment Code: CO-CZ999
+Reason text: Claim adjusted. Refer to payer policy. (Code CZ999 is not a
+standard CARC value.)

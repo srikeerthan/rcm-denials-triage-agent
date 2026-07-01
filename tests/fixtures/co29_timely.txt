@@ -1,0 +1,11 @@
+EXPLANATION OF BENEFITS
+Payer: BlueState PPO
+-----------------------------------------
+Claim Number: 7741-AA-9
+Member Account: 220019
+Service Date: 2025-09-02
+Charge: $560.00
+Allowed: $0.00
+Adjustment Group/Reason: CO-29
+Reason text: The time limit for filing this claim has expired. Claim received
+2026-04-30, which is beyond the contracted 180-day filing window.

@@ -1,0 +1,13 @@
+# --- core (required) ---
+pydantic>=2.7
+pydantic-settings>=2.2
+tenacity>=8.2
+
+# --- LLM framework: PydanticAI v2 (harness-first stable release) ---
+# Full package bundles OpenAI/Anthropic/Google. To slim it down for Anthropic only:
+#   pip install "pydantic-ai-slim[anthropic]"
+pydantic-ai>=2.0,<3
+
+# --- optional (graceful fallbacks exist if absent) ---
+tiktoken>=0.7                # better token-limit precheck; heuristic fallback otherwise
+# logfire>=0.50              # hosted OpenTelemetry trace UI for PydanticAI (optional)
